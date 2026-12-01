@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="">
+    <entry name="InnerGap" type="Int">
+      <label>Gap between windows</label>
+      <default>8</default>
+    </entry>
+    <entry name="OuterGap" type="Int">
+      <label>Gap around the screen edges</label>
+      <default>8</default>
+    </entry>
+    <entry name="TileByDefault" type="Bool">
+      <label>Start every workspace with tiling on</label>
+      <default>false</default>
+    </entry>
+    <entry name="FloatClasses" type="String">
+      <label>Window classes that always float</label>
+      <default></default>
+    </entry>
+  </group>
+</kcfg>

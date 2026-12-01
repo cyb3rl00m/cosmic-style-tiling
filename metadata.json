@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Name": "Cosmic-style Tiling",
+        "Description": "Auto-tiling like the COSMIC desktop: toggle per workspace, new windows split the focused one, drag to swap, resize to adjust.",
+        "Icon": "preferences-system-windows-script",
+        "Authors": [
+            {
+                "Name": "cyb3rl00m"
+            }
+        ],
+        "Id": "cosmicstyletiling",
+        "Version": "1.0",
+        "License": "GPL-3.0-or-later",
+        "EnabledByDefault": false
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js",
+    "KPackageStructure": "KWin/Script",
+    "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted"
+}
